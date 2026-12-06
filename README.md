@@ -93,7 +93,7 @@ Insert a screenshot showing the WiFiManager setup page on your phone.
 
 Insert a screenshot showing the ESP32 successfully connected to the Wi-Fi network and displaying its assigned IP address.
 
-![ESP32 Connected to Wi-Fi](screenshots/serial-monitor-connected.png)
+![ESP32 Connected to Wi-Fi](5ab3211f-ffad-408b-b873-f78d198a5bd2.jpeg)
 
 ## Explanation
 
