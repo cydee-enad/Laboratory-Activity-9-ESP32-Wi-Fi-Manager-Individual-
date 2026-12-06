@@ -87,7 +87,7 @@ Complete the observations based on the actual behavior of your ESP32.
 
 Insert a screenshot showing the WiFiManager setup page on your phone.
 
-![WiFiManager Setup Page](screenshots/wifi-manager-setup.png)
+![WiFiManager Setup Page](https://github.com/cydee-enad/Laboratory-Activity-9-ESP32-Wi-Fi-Manager-Individual-/blob/main/07dbeb2a-f3b2-425f-91a8-93465a865dff.jpeg)
 
 ### 2. Serial Monitor
 
